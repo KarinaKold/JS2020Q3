@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.7.1/dist/leaflet.css" integrity="sha512-xodZBNTC5n17Xt2atTPuE1HxjVMSvLVW9ocqUKLsCC5CXdbqCmblAshOMAS6/keqq/sMZMZ19scR4PsZChSR7A==" crossorigin="" />
+  <link rel="preconnect" href="https://fonts.gstatic.com">
+  <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;700&display=swap" rel="stylesheet">
+  <title>COVID Dashboard</title>
+</head>
+<body>
+  <header>COVID-19 Dashboard</header>
+  <main>
+    <div class="title">
+          <span class="update"></span>
+    </div>
+    <div class="content-top flex">
+
+      <div class="table-wrapper size">
+        <div class="btn"></div>
+        <div class="row">
+          <button class="row-title-area">Данные по миру</button>
+          <button class="row-title-count total">За весь период</button>
+          <button class="row-title-abs absolute">Абсолютная величина</button>
+        </div>
+        <div class="row">
+          <div>
+            <div>Confirmed:</div>
+            <div class="table-cases">--</div>
+          </div>
+          <div>
+            <div>Deaths:</div>
+            <div class="table-deaths">--</div>
+          </div>
+          <div>
+            <div>Recovered:</div>
+            <div class="table-recovered">--</div>
+          </div>
+        </div>
+      </div>
+
+
+      <div class="list size">
+        <div class="btn"></div>
+        <div class="list__container">
+          <div class="list__header">
+            <input type="text" id="list__search" placeholder="Choose country" class="list__search">
+            <select class="list__indicator" id="list__indicator"></select>
+          </div>
+        </div>
+      </div>
+
+      <div class="map-wrapper size">
+        <div class="btn"></div>
+        <script src="https://www.amcharts.com/lib/4/core.js"></script>
+        <script src="https://www.amcharts.com/lib/4/charts.js"></script>
+        <script src="https://www.amcharts.com/lib/4/maps.js"></script>
+        <script src="https://www.amcharts.com/lib/4/geodata/worldLow.js"></script>
+        <script src="https://covid.amCharts.com/data/js/world_timeline.js"></script>
+        <script src="https://covid.amCharts.com/data/js/total_timeline.js"></script>
+        <script src="https://www.amcharts.com/lib/4/themes/animated.js"></script>
+        <div id="chartdiv"></div>
+        </div>
+      </div>
+
+    </div>
+    <div class="content-bot">
+      <div class="graph size">
+        <div class="btn"></div>
+        <canvas class="chart" id="chart"></canvas>
+      </div>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="footer__container">
+      <div class="image-link">
+        2020
+            <span>
+                <svg height="32" class="octicon octicon-mark-github text-white" viewBox="0 0 16 16" version="1.1" width="32" aria-hidden="true">
+                    <path fill-rule="evenodd" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"></path>
+                </svg>
+                <a href="https://github.com/KarinaKold">karinakold</a>
+            </span>
+        <a href="https://rs.school/js/">
+            <div class="span">
+                <div class="footer-icon">
+                  <img src="images/rs_school_js.svg" viewBox="0 0 16 16" width="100" height="80" alt="rsschool">
+                </div>
+            </div>
+        </a>
+      </div>
+    </div>
+  </footer>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/2.9.4/Chart.js" integrity="sha512-hZf9Qhp3rlDJBvAKvmiG+goaaKRZA6LKUO35oK6EsM0/kjPK32Yw7URqrq3Q+Nvbbt8Usss+IekL7CRn83dYmw==" crossorigin="anonymous"></script>
+</body>
+</html>
